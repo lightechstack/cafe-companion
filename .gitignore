@@ -1,0 +1,21 @@
+# Standard ignores: secrets, Terraform, build output, editor files
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+crash.log
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
